@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bulls | AI Stock Analysis & Investment Advice</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="big_bulls_logo.jpg" alt="Big Bulls Logo" class="header-logo">
+            </div>
+            <nav>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#sectors">Sectors</a>
+                <button class="cta-button" id="auth-button">Login/Sign Up</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>Top Sectors to Watch</h3>
+                <ul>
+                    <li>Technology: (AAPL, MSFT)</li>
+                    <li>Renewable Energy: (TSLA, NEE)</li>
+                    <li>Healthcare: (JNJ, PFE)</li>
+                </ul>
+            </div>
+            <div class="sidebar-section testimonial">
+                <h4>Trusted By Experts</h4>
+                <div class="testimonial-card">
+                    <img src="https://via.placeholder.com/50" alt="Profile Picture" class="profile-pic">
+                    <p>"This is the best website I've ever used for quick, data-driven investment insights."</p>
+                    <p class="author">- Surya, Professional Stock Analyst</p>
+                </div>
+            </div>
+        </aside>
+
+        <section class="content-wrapper">
+            <section class="hero-section">
+                <h1>Intelligent Stock Analysis for the Modern Investor.</h1>
+                <p class="sub-headline">Enter the stocks you're interested in to receive AI-powered investment advice. Get 20 free analysis credits upon signing up.</p>
+                <div class="analysis-tool">
+                    <input type="text" id="stock-input" placeholder="Enter stock symbols separated by commas (e.g., AAPL, MSFT, GOOGL)...">
+                    <p class="credit-count" id="credit-display">Log in for 20 free credits.</p>
+                    <button class="cta-button gold-button" id="generate-advice-btn">Generate Advice</button>
+                </div>
+            </section>
+            
+            <section id="analysis-results" class="analysis-results-section hidden">
+                <h2>Analysis Results</h2>
+                <div id="results-container" class="results-grid">
+                    </div>
+            </section>
+        </section>
+    </main>
+
+    <section class="market-ticker">
+        <div class="ticker-content">
+            <span class="ticker-item">NIFTY 50 <span class="price">19,540.25</span> <span class="change positive">+0.5%</span></span>
+            <span class="ticker-item">SENSEX <span class="price">65,600.10</span> <span class="change negative">-0.2%</span></span>
+            <span class="ticker-item">DOW JONES <span class="price">34,500.75</span> <span class="change positive">+1.1%</span></span>
+            <span class="ticker-item">NASDAQ <span class="price">13,870.50</span> <span class="change negative">-0.8%</span></span>
+            <span class="ticker-item">NIFTY 50 <span class="price">19,540.25</span> <span class="change positive">+0.5%</span></span>
+            <span class="ticker-item">SENSEX <span class="price">65,600.10</span> <span class="change negative">-0.2%</span></span>
+            <span class="ticker-item">DOW JONES <span class="price">34,500.75</span> <span class="change positive">+1.1%</span></span>
+            <span class="ticker-item">NASDAQ <span class="price">13,870.50</span> <span class="change negative">-0.8%</span></span>
+        </div>
+    </section>
+
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Login or Sign Up</h2>
+            <div class="auth-options">
+                <button class="auth-google">Sign in with Google</button>
+                <div class="divider">Or</div>
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Password">
+                <button class="cta-button">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="pricing-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>You've run out of credits!</h2>
+            <p>Please purchase more credits or a subscription to continue.</p>
+            <button class="cta-button gold-button" onclick="window.location.href='#pricing'">Go to Pricing</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Big Bulls. All rights reserved.</p>
+            <nav class="footer-nav">
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
